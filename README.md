@@ -2,7 +2,7 @@
 
 The weekend anchor for tokenized stocks on Robinhood Chain. The exchange sleeps from Friday at 4pm to Monday at 9:30am; the price keeps trading on stock perps. Nerith brings that price on-chain every two hours, open to challenge, and lets a pool charge the bot that waits for Monday for the gap it closes.
 
-[Site](https://nerith.xyz) · [Code](https://github.com/nerithhq/nerith) · [Contracts](https://robinhoodchain.blockscout.com/address/0x99021Da57717fFB6189ABF1723Ee199dBe79FD02) · [Backtest data](https://github.com/nerithhq/nerith/blob/main/data/backtest.json)
+[Site](https://nerith.xyz) · [X](https://x.com/nerithhq) · [Code](https://github.com/nerithhq/nerith) · [Contracts](https://robinhoodchain.blockscout.com/address/0x99021Da57717fFB6189ABF1723Ee199dBe79FD02) · [Backtest data](https://github.com/nerithhq/nerith/blob/main/data/backtest.json)
 
 | Part | What it does | What it never does |
 |---|---|---|
